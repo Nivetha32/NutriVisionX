@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment secrets - DO NOT PUSH
+.env
+
+# SQLite (old, replaced by MongoDB)
+*.db
+
+# ML model (large binary - regenerate with train_model.py)
+backend/model.pkl
+
+# Flutter
+flutter_app/.dart_tool/
+flutter_app/build/
+flutter_app/.flutter-plugins-dependencies
+flutter_app/.flutter-plugins
+flutter_app/pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

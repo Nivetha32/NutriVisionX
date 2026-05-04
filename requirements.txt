@@ -1,0 +1,32 @@
+# ─── Backend Core ────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+python-multipart
+
+# ─── Database ────────────────────────────────────────────────
+pymongo[srv]
+
+# ─── Computer Vision & OCR ───────────────────────────────────
+pillow
+pytesseract
+opencv-python
+numpy
+
+# ─── Machine Learning ────────────────────────────────────────
+scikit-learn
+xgboost
+joblib
+shap
+pandas
+seaborn
+matplotlib
+
+# ─── Transformer NLP (Phase 2) ───────────────────────────────
+transformers
+torch
+
+# ─── Other ───────────────────────────────────────────────────
+requests
+pyzbar
